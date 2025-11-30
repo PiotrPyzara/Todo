@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lista zadań</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="navbar">
+        <h1>Moje zadania</h1>
+        <button id="logoutBtn" class="logout-btn">Wyloguj</button>
+      </header>
+      <main>
+        <form id="taskForm">
+          <h2>Dodaj zadanie</h2>
+          <input type="text" id="title" placeholder="Tytuł" required />
+          <textarea id="description" placeholder="Opis..."></textarea>
+          <button type="submit">Dodaj zadanie</button>
+        </form>
+        <ul id="taskList"></ul>
+      </main>
+    </div>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

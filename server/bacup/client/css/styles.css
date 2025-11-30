@@ -1,0 +1,242 @@
+* {
+  margin: 0; /* Usuwa domyślne marginesy */
+  padding: 0; /* Usuwa domyślne odstępy */
+  box-sizing: border-box; /* Ustawia box-sizing na border-box dla lepszego liczenia szerokości */
+  font-family: Arial, Helvetica, sans-serif; /* Ustawia domyślną czcionkę dla całej strony */
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #f4f4f9 0%,
+    #d9e7ff 100%
+  ); /* Ustawia gradient jako tło strony */
+  color: #222; /* Kolor tekstu na stronie */
+  min-height: 100vh; /* Minimalna wysokość body na całą wysokość ekranu */
+}
+
+.container {
+  max-width: 700px; /* Maksymalna szerokość kontenera - SZERZEJ! */
+  margin: 48px auto 0 auto; /* Wyśrodkowanie oraz odstęp od góry */
+  background: #fff; /* Białe tło dla kontenera */
+  border-radius: 18px; /* Zaokrąglenie rogów kontenera */
+  box-shadow: 0 4px 24px rgba(52, 152, 219, 0.08); /* Cień wokół kontenera */
+  padding: 28px 32px 38px 32px; /* Wewnętrzne odstępy: góra, prawo, dół, lewo */
+}
+
+.navbar {
+  display: flex; /* Ustawia flexbox, by elementy były w jednej linii */
+  align-items: center; /* Wyśrodkowuje pionowo elementy w navbarze */
+  justify-content: space-between; /* Rozsuwa elementy na maksymalną odległość */
+  background: none; /* Bez dodatkowego tła */
+  padding: 0 0 20px 0; /* Odstęp tylko na dole navbara */
+  border-bottom: 1px solid #e6ecfa; /* Delikatna linia pod navbar */
+  margin-bottom: 26px; /* Odstęp pod navbar */
+}
+
+.navbar h1 {
+  font-size: 1.65rem; /* Większy rozmiar nagłówka */
+  letter-spacing: 0.04em; /* Minimalne rozstrzelenie liter */
+  color: #2980b9; /* Niebieski kolor nagłówka */
+}
+
+.logout-btn {
+  background: #e74c3c; /* Czerwone tło przycisku wyloguj */
+  color: #fff; /* Biały kolor tekstu przycisku */
+  border: none; /* Brak ramki */
+  padding: 0.55rem 1.15rem; /* Wewnętrzne odstępy przycisku */
+  border-radius: 8px; /* Zaokrąglone rogi */
+  font-size: 1rem; /* Rozmiar czcionki */
+  cursor: pointer; /* Kursor jako "rączka" */
+  box-shadow: 0 2px 10px 0 rgba(231, 76, 60, 0.1); /* Lekki cień */
+  transition: background 0.2s; /* Płynna zmiana koloru */
+}
+
+.logout-btn:hover {
+  background: #c0392b; /* Ciemniejszy czerwony po najechaniu */
+}
+
+/* Formularze */
+form {
+  background: #f9fbfe; /* Jasne tło formularza */
+  padding: 2rem 1.2rem 1.2rem 1.2rem; /* Duże wewnętrzne odstępy */
+  border-radius: 12px; /* Zaokrąglone rogi formularza */
+  box-shadow: 0 2px 7px rgba(52, 152, 219, 0.07); /* Lekki cień */
+  display: flex; /* Flexbox, układ w kolumnie */
+  flex-direction: column; /* Elementy jeden pod drugim */
+  gap: 0.7rem; /* Odstęp między wszystkimi elementami formularza */
+  margin-bottom: 1.3rem; /* Odstęp pod formularzem */
+}
+
+form h2 {
+  font-size: 1.18rem; /* Rozmiar nagłówka formularza */
+  color: #3498db; /* Niebieski kolor nagłówka */
+  margin-bottom: 0.7rem; /* Odstęp pod nagłówkiem */
+  font-weight: 700; /* Pogrubiony tekst nagłówka */
+}
+
+form input,
+form textarea {
+  width: 100%; /* Szerokość na cały formularz */
+  padding: 0.85rem; /* Wewnętrzne odstępy */
+  margin-bottom: 0.12rem; /* Delikatny odstęp dolny */
+  border: 1px solid #bdd7ee; /* Jasna niebieska ramka */
+  border-radius: 6px; /* Zaokrąglone rogi */
+  font-size: 1rem; /* Rozmiar czcionki */
+  background: #fff; /* Białe tło */
+  resize: none; /* Brak możliwości zmiany rozmiaru przez użytkownika (dla textarea) */
+  transition: border 0.2s; /* Płynna zmiana obramowania */
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none; /* Usuwa domyślne podświetlenie */
+  border: 1.5px solid #3498db; /* Grubsza niebieska ramka przy focusie */
+  background: #f4fbff; /* Bardzo jasne niebieskie tło przy focusie */
+}
+
+form textarea {
+  min-height: 65px; /* Minimalna wysokość pola textarea */
+  max-height: 210px; /* Maksymalna wysokość */
+  resize: vertical; /* Pozwala tylko zmieniać wysokość */
+}
+
+form button {
+  width: 100%; /* Przycisk na całą szerokość formularza */
+  padding: 0.82rem; /* Wewnętrzne odstępy */
+  background: #3498db; /* Niebieskie tło */
+  color: white; /* Biały tekst */
+  border: none; /* Brak ramki */
+  border-radius: 7px; /* Zaokrąglone rogi */
+  cursor: pointer; /* Kursor jako ręka */
+  font-size: 1.06rem; /* Rozmiar czcionki */
+  font-weight: bold; /* Pogrubiona czcionka */
+  margin-top: 0.3rem; /* Odstęp nad przyciskiem */
+  transition: background 0.2s; /* Płynna zmiana koloru */
+  box-shadow: 0 2px 7px rgba(52, 152, 219, 0.08); /* Lekki cień */
+}
+form button:hover {
+  background: #2980b9; /* Ciemniejszy niebieski po najechaniu */
+}
+
+.form-links {
+  margin-top: 1.2rem; /* Odstęp od przycisku do linków */
+  text-align: center; /* Wyśrodkowanie linków */
+}
+.form-links p {
+  color: #5c5e62; /* Delikatnie ciemnoszary tekst */
+  font-size: 0.96rem; /* Trochę mniejszy tekst */
+}
+.form-links a {
+  color: #3498db; /* Niebieski kolor linku */
+  text-decoration: underline; /* Podkreślenie linku */
+  transition: color 0.2s; /* Płynna zmiana koloru */
+}
+.form-links a:hover {
+  color: #217dbb; /* Ciemniejszy niebieski po najechaniu */
+}
+
+.error {
+  color: #e74c3c; /* Czerwony kolor tekstu błędu */
+  margin-top: 0.75rem; /* Odstęp nad błędem */
+  margin-bottom: 0; /* Bez dolnego odstępu */
+  font-size: 0.97rem; /* Rozmiar tekstu błędu */
+  min-height: 1.5em; /* Minimalna wysokość, żeby nie "skakało" */
+  text-align: center; /* Wyśrodkowanie błędu */
+}
+
+/* Lista zadań */
+ul#taskList {
+  list-style: none; /* Usuwa punkty listy */
+  margin-top: 2.1rem; /* Duży odstęp nad listą */
+  padding-left: 0; /* Usuwa domyślny padding */
+  min-height: 35px; /* Zapobiega "skakaniu", jeśli lista jest pusta */
+}
+
+li {
+  background: linear-gradient(
+    90deg,
+    #f9fcff 60%,
+    #e6f0fa 100%
+  ); /* Gradientowe, jasne tło zadania */
+  padding: 1.13rem 1.3rem 1.13rem 1.45rem; /* Duże wewnętrzne odstępy w li */
+  margin: 0.8rem 0; /* Odstępy pionowe między zadaniami */
+  border-radius: 10px; /* Zaokrąglone rogi zadania */
+  box-shadow: 0 2px 10px rgba(52, 152, 219, 0.06); /* Lekki cień pod zadaniem */
+  display: flex; /* Flexbox do układu: opis po lewej, przycisk po prawej */
+  align-items: center; /* Wyśrodkowanie elementów w pionie */
+  justify-content: space-between; /* Rozsunięcie tekstu i przycisku */
+  gap: 1.3rem; /* Odstęp między opisem a przyciskiem */
+  position: relative; /* Potrzebne do animacji */
+  animation: fadeIn 0.55s; /* Animacja pojawiania się */
+  word-break: break-word; /* Długi tekst łamie się automatycznie */
+}
+
+li div { flex:1 }
+
+li strong {
+  font-size: 1.07rem; /* Rozmiar tytułu zadania */
+  color: #2378ba; /* Niebieski tytuł */
+  letter-spacing: 0.01em; /* Delikatne rozstrzelenie liter */
+  display: block; /* Nowa linia pod tytułem */
+}
+
+li .desc {
+  color: #555; /* Ciemniejszy szary opis */
+  display: block; /* Nowa linia pod tytułem */
+  font-size: 0.98rem; /* Rozmiar opisu */
+  margin-top: 0.24rem; /* Odstęp nad opisem */
+  word-break: break-word; /* Zawijanie długiego tekstu */
+  max-width: 100%; /* Zapobiega wychodzeniu poza zadanie */
+}
+
+li button {
+  background: #e74c3c; /* Czerwony przycisk "Usuń" */
+  color: white; /* Biały tekst */
+  border: none; /* Brak ramki */
+  padding: 0.47rem 0.95rem; /* Wewnętrzne odstępy przycisku */
+  border-radius: 6px; /* Zaokrąglone rogi */
+  font-size: 1rem; /* Rozmiar czcionki */
+  cursor: pointer; /* Kursor jako ręka */
+  transition: background 0.18s; /* Płynna zmiana koloru */
+  box-shadow: 0 2px 8px rgba(231, 76, 60, 0.1); /* Lekki cień */
+}
+li button:hover {
+  background: #c0392b; /* Ciemniejszy czerwony po najechaniu */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  } /* Początek animacji: niewidoczne, przesunięte w dół */
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  } /* Koniec animacji: widoczne, na miejscu */
+}
+
+@media (max-width: 900px) {
+  .container {
+    max-width: 96vw; /* Mniejsza szerokość kontenera na średnich ekranach */
+    padding: 14px; /* Mniejszy padding */
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    max-width: 99vw; /* Prawie cała szerokość ekranu na telefonie */
+    margin: 0.6rem; /* Mały margines z boków */
+    padding: 7px; /* Mały padding */
+  }
+  form {
+    padding: 1.1rem 0.3rem 1.1rem 0.3rem; /* Zmniejszony padding formularza */
+  }
+  ul#taskList {
+    margin-top: 1.2rem; /* Mniejszy odstęp nad listą na telefonie */
+  }
+  li {
+    padding: 1rem 0.7rem 1rem 0.7rem; /* Mniejsze zadanie na telefonie */
+    gap: 0.5rem; /* Mniejszy odstęp */
+  }
+}

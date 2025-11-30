@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rejestracja</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <form id="registerForm">
+          <h2>Rejestracja</h2>
+          <input type="email" id="email" placeholder="Email" required />
+          <input type="password" id="password" placeholder="Hasło" required />
+          <button type="submit">Zarejestruj się</button>
+          <div class="form-links">
+            <p>
+              Masz już konto?
+              <a href="/login.html">Zaloguj się</a>
+            </p>
+          </div>
+          <p class="error" id="error"></p>
+        </form>
+      </main>
+    </div>
+    <script src="/js/register.js"></script>
+  </body>
+</html>
